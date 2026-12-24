@@ -98,6 +98,11 @@
 
 <div align="center">
 
+<!-- Trophies (mirror — if broken, switch to ./trophy.svg via GitHub Action) -->
+[![trophy](https://github-profile-trophy-fork-two.vercel.app/?username=labhsharma-0507&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+
+<br/>
+
 <!-- Contribution Area Graph Card -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=labhsharma-0507&theme=gruvbox" alt="GitHub Profile Summary" width="100%" />
 
