@@ -98,8 +98,10 @@
 
 <div align="center">
 
-<!-- Trophies (mirror — if broken, switch to ./trophy.svg via GitHub Action) -->
-[![trophy](https://github-profile-trophy-fork-two.vercel.app/?username=labhsharma-0507&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+<!-- Trophies (if broken, use github-profile-trophy-orcin-eta.vercel.app) -->
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-trophies.vercel.app/?username=labhsharma-0507&theme=gruvbox&no-frame=true&no-bg=true&margin-w=10&column=4" alt="GitHub Trophies" />
+</a>
 
 <br/>
 
@@ -109,7 +111,7 @@
 <br/>
 
 <!-- GitHub Stats & Top Languages -->
-<img src="https://github-readme-stats.vercel.app/api?username=labhsharma-0507&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=labhsharma-0507&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages" height="165" />
+<img src="https://github-stats-extended.vercel.app/api?username=labhsharma-0507&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats" height="165" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=labhsharma-0507&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages" height="165" />
 
 </div>
